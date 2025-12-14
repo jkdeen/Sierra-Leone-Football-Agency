@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e8f4ee;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #2f9e44;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 55px;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 25px;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.navbar nav .active {
+    background: #1f7a33;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+/* CONTACT WRAPPER */
+.contact-wrapper {
+    width: 90%;
+    margin: 35px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+}
+
+.contact-wrapper h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Search bar */
+.search-bar {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.search-bar i {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 20px;
+    color: #666;
+}
+
+/* Main content row */
+.content-row {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* FORM BOX */
+.form-box {
+    flex: 1;
+    min-width: 280px;
+}
+
+.form-box h2 {
+    margin-bottom: 15px;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.form-box textarea {
+    height: 120px;
+}
+
+.send-btn {
+    background: #2f9e44;
+    border: none;
+    padding: 14px 28px;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.send-btn a {
+    color: white;
+    text-decoration: none;
+}   
+
+.send-btn:hover {
+    background: #218838;
+}
+
+/* DETAILS BOX */
+.details-box {
+    flex: 1;
+    min-width: 280px;
+}
+
+.details-box h2 {
+    margin-bottom: 15px;
+}
+
+.details-box p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.map-box {
+    width: 100%;
+    height: 200px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.map-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+.socials i {
+    margin: 0 10px;
+    font-size: 20px;
+}
